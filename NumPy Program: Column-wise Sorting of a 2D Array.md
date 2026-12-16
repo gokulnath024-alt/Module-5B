@@ -12,8 +12,26 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
 ## 🧾 Program
-Add code here
+import numpy as np
+
+arr = np.array(eval(input("Enter the 2D array: ")))
+
+sorted_arr = np.sort(arr, axis=0)
+
+print("Original array:")
+print(arr)
+print("Column-wise sorted array:")
+print(sorted_arr)
 
 ## Output
-
+Enter the 2D array: [[9, 4, 7], [3, 8, 1], [6, 2, 5]]
+Original array:
+[[9 4 7]
+ [3 8 1]
+ [6 2 5]]
+Column-wise sorted array:
+[[3 2 1]
+ [6 4 5]
+ [9 8 7]]
 ## Result
+Thus, the NumPy program to sort the elements in each column of a 2D array in ascending order was written and executed successfully.
